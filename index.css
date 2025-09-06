@@ -1,0 +1,90 @@
+
+body{
+    background-color: aquamarine;
+}
+footer{
+    text-align: center;
+    font-size: 25px;
+}
+h1,h2,h3,h4,h5,h6{
+    text-align: center;
+    font-size: 30px;
+    font-style: oblique ;
+    width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 2px solid white;
+    padding: 30px;
+}
+A{
+    font-size: 20px;
+    background-color: rgb(11, 177, 228);
+    color: white;
+    font-style: oblique ;
+}
+div {
+    border: 1px solid black;
+    margin: 25px 50px 75px 100px;
+    background-color: rgb(245, 10, 10);
+    font-style: oblique ;
+    font-size: 20px;
+    color: rgb(233, 224, 224);
+    text-align: center;
+  }
+  .navber{
+    width: 600px;
+    height: 150px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: rgb(10, 245, 194);
+    border: 2px solid black;
+    padding: 20px;
+  }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fdf6e3;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.diary-container {
+    max-width: 800px;
+    margin: auto;
+    background: #fff8dc;
+    padding: 30px;
+    border-radius: 10px;
+    border: 2px dashed #deb887;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #8b4513;
+    font-size: 2.5rem;
+    text-shadow: 1px 1px #fff;
+}
+
+.entry {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #fff;
+    border-left: 5px solid #cd853f;
+    border-radius: 5px;
+    color: black
+}
+
+.entry h2 {
+    margin-bottom: 10px;
+    color: #a0522d;
+}
+
+.entry p {
+    font-size: 1.1rem;
+}
